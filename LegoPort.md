@@ -26,7 +26,8 @@ Yeah! We just created a LegoPort pointing to ```OUTPUT_A```.
 
 Other then, we can get or set different properties from this port!
 ```java
-import ev3dev.hardware.LegoPort
+import ev3dev.hardware.LegoPort;
+import java.util.Arrays;
 
 public static void main(String[] args){
     try {
