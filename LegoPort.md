@@ -57,3 +57,7 @@ You have to specific a port that is a Integer Field or a number between 0 and 7.
 >Q: Why the application throws ```IOException``` wherever I get the addresses or other properties?
 
 There are no connected device or port. So the API couldn't read the properties of the instance.
+
+>Q: This is a rubbish that no one knows!
+
+You can post a issue to show what happens to your code. Or learn Python to use the ev3dev-lang-python bindings.
