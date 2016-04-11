@@ -50,7 +50,9 @@ public static void main(String[] args){
 
 ##FAQ
 >Q: Why a ```InvalidPortException``` is thrown during the creation of the instance?
+
 You have to specific a port that is a Integer Field or a number between 0 and 7.
 
 >Q: Why the application throws ```IOException``` wherever I get the addresses or other properties?
+
 There are no connected device or port. So the API couldn't read the properties of the instance.
