@@ -1,14 +1,14 @@
 Before you start with any of the devices (e.g. Motor, Sensor), you have to create yourself a ```LegoPort``` instance, pointing to your connected port.<br>
 
 The connected port can be specified as a parameter using these Java Fields:<br>
-```LegoPort.INPUT_1``` - Sensor Port 1 <br>
-```LegoPort.INPUT_2``` - Sensor Port 2 <br>
-```LegoPort.INPUT_3``` - Sensor Port 3 <br>
-```LegoPort.INPUT_4``` - Sensor Port 4 <br>
-```LegoPort.OUTPUT_A``` - Motor Port A <br>
-```LegoPort.OUTPUT_B``` - Motor Port B <br>
-```LegoPort.OUTPUT_C``` - Motor Port C <br>
-```LegoPort.OUTPUT_D``` - Motor Port D <br>
+ - Sensor Port 1 - ```LegoPort.INPUT_1```
+ - Sensor Port 2 - ```LegoPort.INPUT_2```
+ - Sensor Port 3 - ```LegoPort.INPUT_3```
+ - Sensor Port 4 - ```LegoPort.INPUT_4```
+ - Motor Port A - ```LegoPort.OUTPUT_A```
+ - Motor Port B - ```LegoPort.OUTPUT_B```
+ - Motor Port C - ```LegoPort.OUTPUT_C```
+ - Motor Port D - ```LegoPort.OUTPUT_D```
 
 To do this, we can use the following code:
 ```java
