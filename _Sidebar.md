@@ -1,0 +1,1 @@
+If you have problems with this library, please post issues to mob41/ev3dev-lang-java/issues or ev3dev/ev3dev-lang 
