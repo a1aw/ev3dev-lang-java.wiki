@@ -1,5 +1,8 @@
 Welcome to the ev3dev-lang-java wiki!
 
+This API is based on the kernel release 9 (3.16.7-ckt21-9-ev3dev-ev3)
+An update is still applying for kernel release 10 [[Link]](http://www.ev3dev.org/news/2016/04/11/Kernel-Release-Cycle-10/)
+
 You will find different tutorials about ev3dev-lang-java here. With this wiki, you will know more about ev3dev-lang-java and be advanced using this API.
 
 ## Tutorials
