@@ -12,7 +12,7 @@ The connected port can be specified as a parameter using these Java Fields:<br>
 
 To do this, we can use the following code:
 ```java
-import ev3dev.hardware.LegoPort
+import org.ev3dev.hardware.LegoPort
 
 public static void main(String[] args){
     try {
@@ -26,7 +26,7 @@ Yeah! We just created a LegoPort pointing to ```OUTPUT_A```.
 
 Other then, we can get or set different properties from this port!
 ```java
-import ev3dev.hardware.LegoPort;
+import org.ev3dev.hardware.LegoPort;
 import java.util.Arrays;
 
 public static void main(String[] args){
