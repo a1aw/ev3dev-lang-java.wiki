@@ -55,3 +55,11 @@ for (int i = 0; i < SCREEN_WIDTH; i++){
 
 lcd.draw(arr);
 ```
+
+## Development stage of LCDGraphics
+The ```LCDGraphics``` class is in very very early development stage. Many methods are still not implemented. The problem behind is it requires high knowledge on pixel and a lot of time to develop. Contributions on this are welcome!
+
+- [ ] All things marked with ```TODO``` in [LCDGraphics.java](https://github.com/mob41/ev3dev-lang-java/blob/develop/src/main/java/org/ev3dev/hardware/LCDGraphics.java)
+- [ ] Moving to ```Graphics2D```
+
+Mark down algorithm.
