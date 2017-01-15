@@ -1,37 +1,19 @@
-First of all, again, you have to create a ```LegoPort``` for you sensor, mentioned in [LegoPort](https://github.com/mob41/ev3dev-lang-java/wiki/LegoPort)
+This is a base class used among all ev3dev sensors.
 
-```java
-LegoPort port = new LegoPort(LegoPort.INPUT_1); //Input 1 is sensor port 1
-```
+sysfs-class-name | sysfs-class-name-prefix
+--- | ---
+lego-sensor | sensor
 
-## Touch Sensor
-1. Import the TouchSensor class
-    
-    ```java
-    import ev3dev.hardware.sensors.TouchSensor
-    ```
-    
-2. Create a touch sensor instance and play with it.
-    
-    ```java
-    TouchSensor touch = new TouchSensor(port);
-    while(true){
-        if (touch.isPressed()){
-            System.out.println("Pressed!");
-        }
-    }
-    ```
-    
-## Color Sensor
-1. Import the ColorSensor class
-    
-    ```java
-    import ev3dev.hardware.sensors.ColorSensor
-    ```
-    
-2. Create a touch sensor instance and play with it.
-    
-    ```java
-    ColorSensor color = new ColorSensor(port);
-    //...further more later. 
-    ```
+## Inherits
+You are probably not using the base class for robot development. Here's a list of sensors that the library supports:
+
+Library support in http://www.ev3dev.org/docs/sensors/ are in heavy development. Only some of the sensors are properly implemented to the library. But all the basic sensors (EV3 original) are implemented according the [language wrapper specification](http://ev3dev-lang.readthedocs.io/en/latest/spec.html).
+
+Manufacturer | P/N | Name | Implemented class-name | Auto-detected | Driver (Module) | Supported
+--- | --- | --- | --- | --- | --- | ---
+ | | Generic NXT Analog Sensor | NXTAnalogSensor | Yes | nxt-analog (nxt-analog-sensor) | Yes
+ | | Generic EV3 Analog Sensor | EV3AnalogSensor | Yes | ev3-analog-XX (ev3-analog-sensor) | Yes
+Charmed Labs | | Pixy (CMUcam5) for LEGO | PixyCmucam5Sensor | Yes | pixy-lego (nxt-i2c-sensor) | Yes
+Dexter Industries | | dFlex | DflexSensor | <b>No</b> | di-flex (nxt-analog-sensor) | Yes
+Fatcatlab | | ADC Adapter | ADCAdapter | Yes | fcl-adc (ev3-uart-sensor) | Yes
+... | ... | All remaining sensors | ... | ... | ... | No
