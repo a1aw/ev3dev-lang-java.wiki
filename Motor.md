@@ -42,19 +42,35 @@ Advanced functions please check the [JavaDoc](https://mob41.github.io/ev3dev-lan
 All motors listed in http://www.ev3dev.org/docs/motors/ are supported. Keep in mind that all Power Functions motors are not automatically detected, and they use the ```DCMotor``` class.
 
 Manufacturer | P/N | Name | Auto-detected | Supported
+
 Actuonix | L12-EV3-100 | L12 EV3 100mm | No | Yes
+
 Actuonix | L12-EV3-50 | L12 EV3 50mm | No | Yes
+
 Lego | 43362 | Motor 9V Mini-motor, newer lighter weight | No | Via DCMotor
+
 Lego | 45502 | EV3 Large Servo Motor | Yes | Yes
+
 Lego | 45503 | EV3 Medium Servo Motor | Yes | Yes
+
 Lego | 47154 | Technic Motor 9V Geared | No | Via DCMotor
+
 Lego | 70823 | Motor 9V Micromotor | No | Via DCMotor
+
 Lego | 71427 | Motor 9V Mini-motor, older heavier weight | No | Via DCMotor
+
 Lego | 74569 | Technic Motor 9V | No | Via DCMotor
+
 Lego | 88002 | Power Functions Train Motor | No | Via DCMotor
+
 Lego | 88003 | Power Functions L-Motor | No | Via DCMotor
+
 Lego | 88004 | Power Functions Servo-Motor | No | Via DCMotor
+
 Lego | 8882 | Power Functions XL-Motor | No | Via DCMotor
+
 Lego | 8883 | Power Functions M-Motor | No | Via DCMotor
+
 Lego | 9670 | E-Motor | No | Via DCMotor
+
 Lego | 9842 | Interactive Servo Motor (NXT) | Yes | Yes
