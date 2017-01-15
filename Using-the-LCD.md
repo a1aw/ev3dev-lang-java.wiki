@@ -33,6 +33,10 @@ g.drawLine(0, 0, 100, 30); //Draws a line from (0,0) to (100,30)
 g.flush(); //Applies the graphics to the LCD
 ```
 
+It should be like this:
+
+![ev3virtuallcd_image](https://mob41.github.io/ev3dev-lang-java/images/ev3virtuallcd.PNG)
+
 ## Advanced
 The library also allows you to draw directly to the buffer. More details please refer to http://www.ev3dev.org/docs/tutorials/using-ev3-lcd/
 
