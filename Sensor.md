@@ -9,7 +9,7 @@ You are probably not using the base class for robot development. Here's a list o
 
 Library support in http://www.ev3dev.org/docs/sensors/ are in heavy development. Only some of the sensors are properly implemented to the library. But all the basic sensors (EV3 original) are implemented according the [language wrapper specification](http://ev3dev-lang.readthedocs.io/en/latest/spec.html).
 
-Manufacturer | P/N | Name | Implemented class-name | Auto-detected | Driver (Module) | Supported
+Manufacturer | P/N | Name | Library class | Auto-detected | Driver | Supported
 --- | --- | --- | --- | --- | --- | ---
  | | Generic NXT Analog Sensor | NXTAnalogSensor | Yes | nxt-analog (nxt-analog-sensor) | Yes
  | | Generic EV3 Analog Sensor | EV3AnalogSensor | Yes | ev3-analog-XX (ev3-analog-sensor) | Yes
