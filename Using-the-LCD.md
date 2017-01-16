@@ -37,6 +37,7 @@ lcd.showVLCD(); //Shows an UI of the virtual LCD
 LCDGraphics g = new LCDGraphics(lcd);
 g.setBlackColor(); //Alternative
 g.drawLine(0, 0, 100, 30); //Draws a line from (0,0) to (100,30)
+g.drawRect(50, 50, 50, 50); //Draws a 50x50 rectangle at (50,50)
 g.flush(); //Applies the graphics to the LCD
 ```
 
