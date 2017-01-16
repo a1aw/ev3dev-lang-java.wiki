@@ -1,6 +1,6 @@
 The library provides an ```LCDGraphics``` class to deal with the LCD. This is a experimental but powerful feature in the library.
 
-All the methods in ```LCDGraphics``` should be working as expected. But the performance on Graphics rendering is really slow.
+All the methods in ```LCDGraphics``` should be working as expected. But the performance on Graphics rendering is really slow. If you encounter problems with the LCD, please post a issue to let me know.
 
 ## Usage
 If you know how to use with ```Graphics2D```, you are in the right way with ```LCDGraphics```. ```LCDGraphics``` is just a implementation of ```Graphics2D```. If possible, you can even hook it to other graphics libraries (i think...)
