@@ -10,6 +10,8 @@ Bug:
 - [ ] Fix images
 
 ## Usage
+If you know how to use with ```Graphics2D```, you are in the right way with ```LCDGraphics```. ```LCDGraphics``` is just a implementation of ```Graphics2D```. If possible, you can even hook it to other graphics libraries (i think...)
+
 ```java
 LCD lcd = new LCD(); //Creates an ev3dev LCD instance.
 
