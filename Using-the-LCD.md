@@ -1,13 +1,6 @@
-The library provides an ```LCDGraphics``` class to deal with the LCD. The ```LCDGraphics``` class is currently experimental. How "experimental" is it? Let's see:
+The library provides an ```LCDGraphics``` class to deal with the LCD. This is a experimental but powerful feature in the library.
 
-![expImg](https://mob41.github.io/ev3dev-lang-java/images/experimental.PNG)
-
-The ```FakeVirtualLCD``` shows the original image rendered by the ```LCDGraphics```'s internal ```BufferedImage```. The ```VirtualLCD``` shows the image rendered (to a ev3dev-compatible pixel byte array) by the ```LCDGraphics```.
-
-Bug:
-- [ ] Fix rendering strings
-- [ ] Fix Black-White color conversion
-- [ ] Fix images
+All the methods in ```LCDGraphics``` should be working as expected. But the performance on Graphics rendering is really slow.
 
 ## Usage
 If you know how to use with ```Graphics2D```, you are in the right way with ```LCDGraphics```. ```LCDGraphics``` is just a implementation of ```Graphics2D```. If possible, you can even hook it to other graphics libraries (i think...)
@@ -23,6 +16,7 @@ LCDGraphics g = new LCDGraphics(lcd); //Creates the LCDGraphics class
 g.setColor(Color.BLACK);
 g.drawLine(0, 0, 100, 30); //Draws a line from (0,0) to (100,30)
 g.fillRect(50, 50, 25, 25); //Draws a 25x25 rectangle at (50,50)
+g.drawString("Hello World, ev3dev!", 0, 100); //Draws the string at (0, 100)
 
 g.flush(); //Applies the graphics to the LCD
 ```
@@ -69,6 +63,6 @@ lcd.draw(arr);
 ```
 
 ## Development stage of LCDGraphics
-The ```LCDGraphics``` class is still experimental.
+The ```LCDGraphics``` class is still experimental, still requires graphics performance optimizations.
 
-- [ ] Lots of bugs... XD
+- [ ] Rewrite a method to read pixels data directly, not to use ```getRGB()``` method, as it is so unnecessary and it lowers down the performance. (```LCDGraphics.flush()``` method)
