@@ -1,19 +1,24 @@
-The library provides an ```LCDGraphics``` class to deal with the LCD. But in this stage, the ```LCDGraphics``` class haven't implemented completely. This page is only for testing the features.
+The library provides an ```LCDGraphics``` class to deal with the LCD. The ```LCDGraphics``` class is currently experimental. How "experimental" is it? Let's see:
 
+![expImg](https://mob41.github.io/ev3dev-lang-java/images/experimental.PNG)
+
+The ```FakeVirtualLCD``` shows the original image rendered by the ```LCDGraphics```'s internal ```BufferedImage```. The ```VirtualLCD``` shows the image rendered (to a ev3dev-compatible pixel byte array) by the ```LCDGraphics```.
+
+Bug:
+- [ ] Fix rendering strings
+- [ ] Fix Black-White color conversion
+- [ ] Fix images
+
+## Usage
 ```java
 LCD lcd = new LCD(); //Creates an ev3dev LCD instance.
 
 LCDGraphics g = new LCDGraphics(lcd); //Creates the LCDGraphics class
 
-//The LCD only supports BLACK and WHITE. Specifying other colors
-//will result an exception
-
-//g.setColor(Color.WHITE); //Sets color to Color.WHITE
-//g.setWhiteColor(); //Alternative
-//g.setColor(Color.BLACK); //Sets color to Color.BLACK
-g.setBlackColor(); //Alternative
-
-//The library currently implements the drawLine() and fillRect() method
+//Although you are able to set colors other than BLACK and WHITE,
+//the result is only BLACK and WHITE, and if there will be problems
+//if color images are specified.
+g.setColor(Color.BLACK);
 g.drawLine(0, 0, 100, 30); //Draws a line from (0,0) to (100,30)
 g.fillRect(50, 50, 25, 25); //Draws a 25x25 rectangle at (50,50)
 
