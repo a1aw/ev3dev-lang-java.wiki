@@ -1,3 +1,5 @@
+>:warning: This wiki will be no longer valid. The wiki is moving to https://mob41.github.io/ev3dev-lang-java
+
 Welcome to the ev3dev-lang-java wiki!
 
 This API is based on the kernel release 10 ```v3.16.7-ckt26-10-ev3dev-ev3``` (Current) (v10)
